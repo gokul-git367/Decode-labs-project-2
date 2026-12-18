@@ -1,0 +1,36 @@
+{
+  "data": {
+    "raw_rows": 284807,
+    "raw_fraud": 492,
+    "rows": 275663,
+    "fraud": 473,
+    "duplicates_removed": 9144,
+    "fraud_rate_pct": 0.1716
+  },
+  "LogisticRegression": {
+    "best_params": {
+      "classifier__C": 1.0,
+      "smote__k_neighbors": 3
+    },
+    "cv_average_precision": 0.7363998076209455,
+    "cv_roc_auc": 0.9723185203788741,
+    "cv_recall": 0.8994035087719299,
+    "cv_precision": 0.054069174840465375,
+    "cv_f1": 0.1019819433057633,
+    "oof_f1_threshold": 0.9999999676061947,
+    "tune_seconds": 31
+  },
+  "RandomForest": {
+    "best_params": {
+      "classifier__max_depth": 20,
+      "smote__k_neighbors": 7
+    },
+    "cv_average_precision": 0.8469688717488854,
+    "cv_roc_auc": 0.9723858123526341,
+    "cv_recall": 0.8305964912280702,
+    "cv_precision": 0.8543452185557449,
+    "cv_f1": 0.8420117378084709,
+    "oof_f1_threshold": 0.6191438977736371,
+    "tune_seconds": 1605
+  }
+}

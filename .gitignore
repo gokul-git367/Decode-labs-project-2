@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+
+# data is not published (downloaded by src/fetch_data.py); CSV outputs are regenerated
+*.csv
+*.log
